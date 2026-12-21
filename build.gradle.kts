@@ -27,7 +27,7 @@ val natpryceVersion = "1.6.10.0"
 val kotestVersion = "6.2.7"
 val kotlinxSerializationVersion = "1.13.0"
 val mockOAuth2ServerVersion = "7.0.1"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val swaggerRequestValidatorVersion = "3.0.0"
 val wiremockVersion = "3.13.2"
 
@@ -72,15 +72,15 @@ dependencies {
     testImplementation("com.atlassian.oai:swagger-request-validator-restassured:$swaggerRequestValidatorVersion")
 
     // Sårbarheter
-    implementation(platform("io.netty:netty-bom:4.2.21.Final")) {
+    implementation(platform("io.netty:netty-bom:4.2.22.Final")) {
         because("Align Netty modules on a patched release")
     }
 
     constraints {
-        implementation("tools.jackson.core:jackson-databind:3.3.0") {
+        implementation("tools.jackson.core:jackson-databind:3.3.1") {
             because("Multiple versions of jackson-databind has vulnerable dependencies. Affected version >= 3.2.0, <= 3.2.2")
         }
-        testImplementation("com.fasterxml.jackson.core:jackson-databind:2.23.0") {
+        testImplementation("com.fasterxml.jackson.core:jackson-databind:2.23.1") {
             because("Multiple versions of jackson-databind has vulnerable dependencies. Affected version >= 2.22.0, < 2.22.2")
         }
         testImplementation("com.google.guava:guava:33.8.0-jre") {
