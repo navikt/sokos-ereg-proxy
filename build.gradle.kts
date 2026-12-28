@@ -18,18 +18,18 @@ repositories {
 }
 
 val ktorVersion = "3.6.3"
-val kotlinxDatetimeVersion = "0.8.0-0.6.x-compat"
-val logbackVersion = "1.6.8"
+val kotlinxDatetimeVersion = "0.9.0-0.6.x-compat"
+val logbackVersion = "1.6.10"
 val logstashVersion = "9.0"
-val micrometerVersion = "1.18.0"
+val micrometerVersion = "1.18.1"
 val kotlinLoggingVersion = "3.0.5"
 val natpryceVersion = "1.6.10.0"
-val kotestVersion = "6.2.7"
+val kotestVersion = "6.3.0"
 val kotlinxSerializationVersion = "1.13.0"
 val mockOAuth2ServerVersion = "7.0.1"
 val mockkVersion = "1.14.13"
 val swaggerRequestValidatorVersion = "3.0.0"
-val wiremockVersion = "3.13.2"
+val wiremockVersion = "3.13.3"
 
 dependencies {
 
